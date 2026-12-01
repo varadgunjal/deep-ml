@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:02:01.088Z",
+  "generated_at": "2026-12-01T20:47:20.986Z",
   "items": {
     "math:51": {
       "kind": "math",
@@ -233,6 +233,17 @@
       "path": "math/0066-online-softmax-running-max-and-correction",
       "first_solved_at": "2026-11-28T16:02:00.517Z",
       "last_pushed_at": "2026-11-28T16:02:00.517Z"
+    },
+    "math:45": {
+      "kind": "math",
+      "id": "45",
+      "title": "Uniform Quantization: Scale and Zero-Point",
+      "difficulty": "medium",
+      "category": "Quantization",
+      "url": "https://www.deep-ml.com/math-problems/45",
+      "path": "math/0045-uniform-quantization-scale-and-zero-point",
+      "first_solved_at": "2026-12-01T20:47:20.005Z",
+      "last_pushed_at": "2026-12-01T20:47:20.005Z"
     }
   }
 }
